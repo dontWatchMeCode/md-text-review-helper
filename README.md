@@ -1,6 +1,13 @@
 # Markdown Feedback Preview
 
-Readonly preview tool for review folders.
+Read-only preview for Markdown documents with review comments stored as JSON.
+
+## Run locally
+
+```bash
+npm install
+npm run dev
+```
 
 ## Validate
 
@@ -26,7 +33,7 @@ public/reviews/<folder>/01-my-comment.comment.json
 
 ### Add a comment
 
-1. Create a `*.comment.json` file in the review folder.
+Create a `*.comment.json` file in the review folder:
 
 ```json
 {
@@ -44,6 +51,7 @@ public/reviews/<folder>/01-my-comment.comment.json
 
 Required: `id`, `anchor.quote`, `body`. Status defaults to `open`. Types: `note`, `question`, `issue`, `suggestion`, `warning`, `praise`, `todo`. Statuses: `open`, `resolved`, `ignored`.
 
-2. Folder indexes are auto-generated — do not edit manually.
-3. The app picks up new files within 5 seconds.
-4. Run `npm run validate` to verify.
+Run `npm run validate` to check the file.
+
+- Folder indexes are generated automatically.
+- The app picks up new files within 5 seconds.
