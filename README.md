@@ -1,6 +1,6 @@
 # Markdown Feedback Preview
 
-Read-only preview for Markdown documents with review comments stored as JSON.
+Preview Markdown documents and update review comment status. The Markdown stays read-only; comments are stored as JSON.
 
 ## Run locally
 
@@ -31,6 +31,8 @@ public/reviews/<folder>/01-my-comment.comment.json
 - `index.md` — the reviewed document (immutable).
 - `*comment.json` — one comment per file.
 
+Git ignores review files under `public/reviews/` by default.
+
 ### Add a comment
 
 Create a `*.comment.json` file in the review folder:
@@ -54,4 +56,4 @@ Required: `id`, `anchor.quote`, `body`. Status defaults to `open`. Types: `note`
 Run `npm run validate` to check the file.
 
 - Folder indexes are generated automatically.
-- The app picks up new files within 5 seconds.
+- The app checks for new files about every five seconds.
