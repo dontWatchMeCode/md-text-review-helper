@@ -2,6 +2,8 @@
 
 Preview Markdown documents and update review comment status. The Markdown stays read-only; comments are stored as JSON.
 
+![Markdown review with the open-comments filter enabled and an issue expanded beside its highlighted quote](screenshots/open-comments.png)
+
 ## Run locally
 
 ```bash
