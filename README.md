@@ -57,3 +57,7 @@ Run `npm run validate` to check the file.
 
 - Folder indexes are generated automatically.
 - The app checks for new files about every five seconds.
+
+## License
+
+MIT, see [LICENSE](LICENSE).
